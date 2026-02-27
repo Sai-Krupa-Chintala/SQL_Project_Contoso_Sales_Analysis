@@ -4,7 +4,7 @@
 
 An end-to-end SQL analysis of the Contoso retail dataset, exploring customer lifetime value, cohort revenue patterns, and retention behavior. This project builds a reusable analytical view and answers four core business questions using advanced PostgreSQL techniques.
 
-🔗 **[View Live Dashboard](https://Sai-Krupa-Chintala.github.io/contoso-sales-analysis)**
+🔗 **[View Live Dashboard](https://sai-krupa-chintala.github.io/SQL_Project_Contoso_Sales_Analysis/)**
 
 ---
 
